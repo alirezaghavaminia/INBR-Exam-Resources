@@ -75,7 +75,7 @@
     * [حل سوال‌های دی ۱۴۰۴](https://www.aparat.com/v/maanlf6)
 
 
- * [یوتیوب معماری سرا](https://www.youtube.com/@memarisara/playlists) یک سری مطالب خوب درش هست. مقررات ملی را روخانی کرده اند.
+ * [یوتیوب معماری سرا](https://www.youtube.com/@memarisara/playlists) یک سری مطالب خوب درش هست. مقررات ملی را روخوانی کرده اند.
 
 
 # تهیه منابع فیزیکی (کتاب‌ها)
